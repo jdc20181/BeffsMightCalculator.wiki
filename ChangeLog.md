@@ -18,5 +18,12 @@ The new version has been released with minor improvments and more to come day to
 
 -Added the version in the footer area. 
 
+
+
+#Version 1.1.0 
+
+Change log notes for Version 1.1.0 can be read <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Version-1.1.0-ChangeLog">Here</a>
+
+#Stay up to date with changes!
 Read the latest changes in the Dev. Log wiki! 
 <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Dev-Log">Daily Dev. Log</a>
