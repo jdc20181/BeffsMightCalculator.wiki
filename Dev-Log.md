@@ -1,3 +1,23 @@
+#Version 1.2.0 Dev. Log 
+
+Summary:
+
+-Adding a better touch on the desktop site, moving it to jQuery, to match the mobile version.
+
+-Add more CSS options to the mobile version
+
+-Begin Development of the android BMC
+
+-Begin Development of the Desktop App
+
+-Begin Development of the new BMC website, migrating over to the new site very soon!
+
+-Possibly add ads to the site, with a option to shut them off* (to generate revenue to pay developer fees and get a IOS app)
+
+
+
+*Shutting them off wouldn't disable them, they will likely be smaller or not as frequent. See <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Ads">Here</a> for more info
+
 #BeffsMightCalculator Version 1.1.0 Beta Testing Development Log
 
 A quick note that Version 1.1.0 has been released and features of this version are going to be tested and added over the next few days!
