@@ -1,1 +1,1 @@
- 
+ Welcome to the BMC Wiki! You can see the Table of contents, by going to the docs folder in the code tab!
