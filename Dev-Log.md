@@ -14,9 +14,13 @@ Summary:
 
 -Possibly add ads to the site, with a option to shut them off* (to generate revenue to pay developer fees and get a IOS app)
 
-
+-Adding a Toggle switch to enable or disable Beta Testing Features**
 
 *Shutting them off wouldn't disable them, they will likely be smaller or not as frequent. See <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Ads">Here</a> for more info
+
+**BetaTesting Features are currently being tested on the Desktop Version only, and will be to the mobile version soon!
+
+
 
 #BeffsMightCalculator Version 1.1.0 Beta Testing Development Log
 
