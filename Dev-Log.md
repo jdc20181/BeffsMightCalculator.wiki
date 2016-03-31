@@ -1,3 +1,7 @@
+#BeffsMightCalculator Version 1.1.0 Beta Testing Development Log
+
+A quick note that Version 1.1.0 has been released and features of this version are going to be tested and added over the next few days!
+
 #BeffsMightCalculator Version 1.1 Dev. Log
 
 -Adding support for Multiples of 1,10,50,100,500,1k,10k,100k. (Mobile version will not see this for a while)
