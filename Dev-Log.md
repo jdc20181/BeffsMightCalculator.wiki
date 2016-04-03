@@ -1,3 +1,26 @@
+#Version 1.2.1 Dev. Log
+
+-Made some improvments
+
+-Added design, and some other small changes
+
+-Added a beta test site, temporialy. 
+
+-Adding a menu to site
+
+-Adding custom CSS 
+
+-Sperating Js CSS and HTML into seperate files (see Working Dev. in the Dev folder for the latest!)
+
+-Working on getting packs added (X10 X50 X100 etc.)
+
+-Adding A Private Policy for the beta site
+
+-Adding a updated TOS, with some additional terms. 
+
+-Adding a players guide, open for editing. 
+
+
 #Version 1.2.0 Dev. Log 
 
 Summary:
