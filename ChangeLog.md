@@ -1,4 +1,6 @@
+#Pre-Release Version 1.2.0 
 
+Adding several fixes, and adding a few more before release view full details <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Pre-Release-Version-1.2.0">Here</a>
 #Version 1.1.2 (Bug fix)
 
 This was just a patch with a bug fix, no further details needed. 
