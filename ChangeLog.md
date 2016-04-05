@@ -1,4 +1,8 @@
 
+#Version 1.1.2 (Bug fix)
+
+This was just a patch with a bug fix, no further details needed. 
+
 
 #Version 1.1.0 
 
