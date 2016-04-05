@@ -18,7 +18,7 @@ The JS functions are simply part of the document.
 
 With the mobile version keep in mind it is a *Mobile Version* and that anythign you do needs to be matching with jQuery Mobile style.
 
-You can use the editor adopted from another site at http://beffsmc.beffsbrowser.tk/editor.html
+You can use the editor adopted from another site <a href="http://beffsmightcalculator.tk/editor.html">here</a>
 
 #Issues
 
