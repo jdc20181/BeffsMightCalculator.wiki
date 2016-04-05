@@ -1,11 +1,15 @@
-#Version 1.0 Beta
-
-Info can be read about Version 1.0 <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Version-1.0.0-Beta-Changelog">Here</a>
 
 
 #Version 1.1.0 
 
 Change log notes for Version 1.1.0 can be read <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Version-1.1.0-ChangeLog">Here</a>
+
+
+#Version 1.0 Beta
+
+Info can be read about Version 1.0 <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Version-1.0.0-Beta-Changelog">Here</a>
+
+
 
 #Stay up to date with changes!
 Read the latest changes in the Dev. Log wiki! 
