@@ -1,3 +1,11 @@
+#Version Release 1.2.5
+
+-Last Preperations for release are on the way!
+
+-Fixed several bugs, now have design 
+
+-Issues: Mobile version isn't zooming correctly!
+
 
 #Version 1.2.1B Dev. Log
 
