@@ -1,3 +1,17 @@
+
+#Version 1.2.0 Beta Alpha
+
+-Released! 
+
+-Added Tool Tips for assitance in filling out the fields (just in case!)
+
+-Plans for a navigation menu are coming soon!
+
+-A way to "Save" data into a excel sheet or google docs is coming soon!
+
+-Multiplier Packs are on the way 
+
+
 #Pre-Release Version 1.2.0 
 
 Adding several fixes, and adding a few more before release view full details <a href="https://github.com/jdc20181/BeffsMightCalculator/wiki/Pre-Release-Version-1.2.0">Here</a>
