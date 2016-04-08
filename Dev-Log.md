@@ -1,4 +1,4 @@
-#Version Release 1.2.5
+#Version Release 1.2.0
 
 -Last Preperations for release are on the way!
 
