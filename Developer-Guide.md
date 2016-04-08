@@ -26,9 +26,8 @@ Bugs are common and a expected part of development, if you can I ask before you 
 The improvments or changes will be directed by myself, or a trusted team member. 
 
 #Submitting patches
-Most of the time your patch will most likely be denied. But don't run away, as I said the development is open, but I really ask you help with bugs
-as that is what needs to be helped with. If we have everyone who contributes adding major code changes bugs can't be seen at code level. But
-if you are only working on bugs, then you can find and help fix them. 
+
+Patches are accepted if they are needed, otherwise they will be denied. I will consider any patches, but in most times not apply them, as if it isn't a major issue it doesn't need messed with!
 
 
 #Thank you!
