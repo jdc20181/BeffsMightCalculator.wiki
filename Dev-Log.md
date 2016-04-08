@@ -1,7 +1,7 @@
 
 #Version 1.2.1B Dev. Log
 
--Added Tool Tips, the icon is couresy of a CC license icon which can be viewed <a href="http://www.iconarchive.com/show/id-icons-by-delacro/Help-icon.html">Here</a>
+-Added Tool Tips, the icon is courtesy of a CC license icon which can be viewed <a href="http://www.iconarchive.com/show/id-icons-by-delacro/Help-icon.html">Here</a>
 
 -*Working on currently* Adding Pack options (X10 x50 X100 etc)
 
