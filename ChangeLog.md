@@ -1,4 +1,15 @@
+#Version 1.2.1 Planning/Beta 
 
+The progress of this testing can be seen <a href="http://jdc20181.github.io/BeffsMightCalculator/Experimental.html">Here</a>
+
+-Fixes to the overall speed. 
+
+-Retest PHP integration. 
+
+-Move to Github perminately. 
+
+-More info to come!
+Stay tuned to <a href=https://github.com/jdc20181/BeffsMightCalculator/wiki/Version-1.2.1-Beta-Planning">this </a> article
 #Version 1.2.0 Beta Alpha
 
 -Released! 
