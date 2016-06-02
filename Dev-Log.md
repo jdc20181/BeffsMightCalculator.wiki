@@ -7,6 +7,28 @@
 -Issues: Mobile version isn't zooming correctly!
 
 
+#Version 1.2.1 (Final)
+
+-Fixing issues with mobile version is in progress
+
+-Adding the Multiple packs will come soon (or something similar)
+
+-Adding fixes to the links (they dont want to open!!)
+
+-Adding a Hotfix for a few bugs
+
+-Adding More features (List details and more to come)
+
+-Adding a KOC Edition (in progress)
+
+-Adding Progress bar (for large amounts!)
+
+-Adding more style
+
+-Adding a feedback- Feedback is needed to keep the site going!
+
+
+
 #Version 1.2.1B Dev. Log
 
 -Added Tool Tips, the icon is courtesy of a CC license icon which can be viewed <a href="http://www.iconarchive.com/show/id-icons-by-delacro/Help-icon.html">Here</a>
