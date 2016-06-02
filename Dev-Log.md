@@ -1,13 +1,4 @@
-#Version Release 1.2.0
-
--Last Preperations for release are on the way!
-
--Fixed several bugs, now have design 
-
--Issues: Mobile version isn't zooming correctly!
-
-
-#Version 1.2.1 (Final)
+#Version 1.9.0 (Final)
 
 -Fixing issues with mobile version is in progress
 
@@ -29,6 +20,19 @@
 
 
 
+
+#Version Release 1.2.0
+
+-Last Preperations for release are on the way!
+
+-Fixed several bugs, now have design 
+
+-Issues: Mobile version isn't zooming correctly!
+
+
+
+
+
 #Version 1.2.1B Dev. Log
 
 -Added Tool Tips, the icon is courtesy of a CC license icon which can be viewed <a href="http://www.iconarchive.com/show/id-icons-by-delacro/Help-icon.html">Here</a>
@@ -36,8 +40,6 @@
 -*Working on currently* Adding Pack options (X10 x50 X100 etc)
 
 -More to come! 
-
-
 
 
 #Version 1.2.1 Dev. Log
